@@ -1,0 +1,93 @@
+[
+    {
+      "id": "1",
+      "title": "React Basics",
+      "isFav":"",
+      "category": "react"
+    },
+    {
+      "id": "2",
+      "title": "Advanced React Patterns",
+      "isFav":"",
+      "category": "react"
+    },
+    {
+      "id": "3",
+      "title": "JavaScript Essentials",
+      "isFav":"",
+      "category": "javascript"
+    },
+    {
+      "id": "4",
+      "title": "Modern JavaScript",
+      "isFav":"",
+      "category": "javascript"
+    },
+    {
+      "id": "5",
+      "title": "Cooking 101",
+      "isFav":"",
+      "category": "cooking"
+    },
+    {
+      "id": "6",
+      "title": "Baking Basics",
+      "isFav":"",
+      "category": "cooking"
+    },
+    {
+      "id": "7",
+      "title": "Fantasy Worlds",
+      "isFav":"",
+      "category": "fantasy"
+    },
+    {
+      "id": "8",
+      "title": "Epic Quests",
+      "isFav":"",
+      "category": "fantasy"
+    },
+    {
+      "id": "9",
+      "title": "History of Art",
+      "isFav":"",
+      "category": "art"
+    },
+    {
+      "id": "10",
+      "title": "Digital Painting",
+      "isFav":"",
+      "category": "art"
+    },
+    {
+      "id": "11",
+      "title": "Machine Learning 101",
+      "isFav":"",
+      "category": "ai"
+    },
+    {
+      "id": "12",
+      "title": "AI for Beginners",
+      "isFav":"",
+      "category": "ai"
+    },
+    {
+      "id": "13",
+      "title": "Python Crash Course",
+      "isFav":"",
+      "category": "python"
+    },
+    {
+      "id": "14",
+      "title": "Data Science with Python",
+      "isFav":"",
+      "category": "python"
+    },
+    {
+      "id": "15",
+      "title": "Web Development Complete",
+      "isFav":"",
+      "category":"web"
+    }
+  ]
+  
